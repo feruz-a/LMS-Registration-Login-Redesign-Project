@@ -25,7 +25,10 @@ The goal is to improve usability, accessibility, and modern UX practices.
 
 ## Figma Design
 
-**PASTE YOUR FIGMA LINK HERE**
+https://www.figma.com/design/iGoSfXw8XdG0UcwZVyYnYs/LMS-Registration---Login-Redesign?node-id=0-1&t=uhU2WUTnA6Xw9dxL-1
+
+https://www.figma.com/proto/iGoSfXw8XdG0UcwZVyYnYs/LMS-Registration---Login-Redesign?page-id=0%3A1&node-id=1-3&p=f&viewport=16%2C-1007%2C0.41&t=6tWeGIzIUJp8O5ve-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1%3A3
+
 
 ## Project Phases
 1. Research & UX Audit
