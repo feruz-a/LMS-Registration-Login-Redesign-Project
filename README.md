@@ -1,8 +1,8 @@
 # LMS-Registration-Login-Redesign-Project
 
 ##  Project Overview
-This project is a UX/UI redesign of an LMS authentication flow, including Login, Sign Up, and Dashboard pages.  
-The goal is to improve usability, accessibility, and modern UX practices.
+This project is a UX/UI redesign of FidelTutorials' LMS authentication flow, the Login, Sign Up, and Dashboard pages.  
+The goal is to improve some frictions I got during auditing.
 
 ## Found friction points
 - The sign-in button remains visually dimmed even after all required fields are correctly filled.
